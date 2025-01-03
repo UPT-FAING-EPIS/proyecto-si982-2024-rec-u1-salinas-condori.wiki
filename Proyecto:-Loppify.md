@@ -28,7 +28,7 @@
 
 ### 1.1 Definición del problema
 
-(Contenido sobre la definición del problema aquí.)
+(Contenido sobre la definición del problema aquí.) 
 
 ### 1.2 Objetivo general y objetivos específicos
 
